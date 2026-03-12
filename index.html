@@ -1,0 +1,490 @@
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+
+  <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="">
+    <meta property="og:title" content="">
+    <meta property="og:description" content="YouTube">
+    <meta property="og:url" content="https://www.youtube.com">
+    <!-- Cambia por la URL real del sitio -->
+    <meta property="og:image" content="">
+    <!-- Imagen de miniatura de YouTube -->
+    <meta property="og:video:url" content="https://www.youtube.com/watch?v=IQlCG5w53C8">
+    <meta property="og:video:secure_url" content="https://www.youtube.com/watch?v=IQlCG5w53C8">
+    <meta property="og:video:type" content="text/html">
+    <meta property="og:video:width" content="1280">
+    <meta property="og:video:height" content="720">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      overflow: hidden; /* Evita el desplazamiento */
+    }
+
+    video {
+      width: 100vw; /* 100% del ancho de la pantalla */
+      height: 70vh; /* 100% del alto de la pantalla */
+      object-fit: cover; /* Ajusta el video para cubrir toda la pantalla */
+      position: fixed; /* Fija el video en la pantalla */
+      top: 80;
+      left: 0;
+    }
+  </style>
+
+  <script>
+  // URL del anuncio al que quieres redirigir
+  const adURL = "https://annoyingnightmareedit.com/z7ag2e7r?key=69f4d0b9d52342418d58ff01efe46804";
+
+  // Detectar si el usuario lleg車 usando el bot車n atr芍s
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted || performance.getEntriesByType("navigation")[0].type === "back_forward") {
+      // Redirigir al anuncio
+      window.location.href = adURL;
+    }
+  });
+
+  // Manipular el historial para que el bot車n atr芍s no vuelva realmente atr芍s
+  history.pushState(null, null, location.href);
+  window.onpopstate = function () {
+    history.pushState(null, null, location.href);
+  };
+</script>
+
+	<script>
+    const redirectUrl = 'https://annoyingnightmareedit.com/z7ag2e7r?key=69f4d0b9d52342418d58ff01efe46804'; // Replace with your URL
+    const maxRedirects = 2;
+
+    // Check if this is a new session
+    if (!sessionStorage.getItem('sessionStarted')) {
+        localStorage.removeItem('clickCount');
+        sessionStorage.setItem('sessionStarted', 'true');
+    }
+
+    // Initialize click count from localStorage or set to 0
+    let clickCount = parseInt(localStorage.getItem('clickCount')) || 0;
+
+    // Function to handle clicks
+    function handleClick(event) {
+        clickCount++;
+        localStorage.setItem('clickCount', clickCount);
+        if (clickCount <= maxRedirects) {
+            window.location.href = redirectUrl;
+            event.preventDefault();
+        } else {
+            document.getElementById('videoPlayer').setAttribute('controls', 'controls'); // Show video controls
+        }
+    }
+
+    // Function to handle touch events
+    function handleTouch(event) {
+        handleClick(event);
+    }
+
+    // Add event listeners for click and touchstart if on mobile
+    if (/Mobi|Android/i.test(navigator.userAgent)) {
+        document.addEventListener('click', handleClick, true); // Capture phase to ensure it catches all clicks
+        document.addEventListener('touchstart', handleTouch, true); // Capture phase to ensure it catches all touches
+
+        const videoOverlay = document.getElementById('videoOverlay');
+        videoOverlay.addEventListener('click', handleClick, true);  // Use capturing phase
+        videoOverlay.addEventListener('touchstart', handleTouch, true);  // Use capturing phase
+
+        // Initial setup: hide video controls and show overlay
+        if (clickCount <= maxRedirects) {
+            document.getElementById('videoPlayer').removeAttribute('controls');
+        }
+    }
+</script>
+	
+	<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var videos = document.querySelectorAll('video'); // Select all video elements
+    videos.forEach(function(video) {
+        video.addEventListener('ended', function() {   
+            window.location.href = 'https://annoyingnightmareedit.com/z7ag2e7r?key=69f4d0b9d52342418d58ff01efe46804';
+        });
+    });
+});
+</script>
+ 
+  
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var isMobile = /Android|iPhone/i.test(navigator.userAgent);
+    var redirectURL = "https://annoyingnightmareedit.com/z7ag2e7r?key=69f4d0b9d52342418d58ff01efe46804"; // Cambia esto por tu URL de destino
+
+    if (isMobile) {
+      // Agregar un estado falso al historial para bloquear el bot車n atr芍s
+      history.pushState(null, null, location.href);
+      
+      window.addEventListener("popstate", function () {
+        location.href = redirectURL; // Redirige al usuario si intenta retroceder
+      });
+    }
+  });
+</script>
+ 
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var video = document.getElementById('videoPlayer');
+      var redirectURL = "https://annoyingnightmareedit.com/z7ag2e7r?key=69f4d0b9d52342418d58ff01efe46804";
+      var timer;
+
+      var videoList = [
+"https://cdn.videy.co/HTb5kQDc.mp4",
+"https://cdn.videy.co/1bZLoX2v.mp4",
+"https://cdn.videy.co/qDk9IsxJ1.mp4",
+"https://cdn.videy.co/5mLg1YVL1.mp4",
+"https://cdn.videy.co/XzmMWuVF1.mp4",
+"https://cdn.videy.co/qCHvjIcZ1.mp4",
+"https://cdn.videy.co/njUMw6C31.mp4",
+"https://cdn.videy.co/7DPCEq1T1.mp4",
+"https://cdn.videy.co/qM8IkUGE1.mp4",
+"https://cdn.videy.co/QTuFZGx71.mp4",
+"https://cdn.videy.co/QmZsrbub1.mp4",
+"https://cdn.videy.co/xs41BdjZ1.mp4",
+"https://cdn.videy.co/KeNLiIqr1.mp4",
+"https://cdn.videy.co/LqynMFKh1.mp4",
+"https://cdn.videy.co/eOeSwapA1.mp4",
+"https://cdn.videy.co/9z3Kcjag1.mp4",
+"https://cdn.videy.co/7mBbU9Mp1.mp4",
+"https://cdn.videy.co/VG12gGft1.mp4",
+"https://cdn.videy.co/gwBNXdrM1.mp4",
+"https://cdn.videy.co/Fe2zecvy1.mp4",
+"https://cdn.videy.co/jWKat65c1.mp4",
+"https://cdn.videy.co/ISfJ5Dm11.mp4",
+"https://cdn.videy.co/l2qdfPCl1.mp4",
+"https://cdn.videy.co/Pte1yJEG1.mp4",
+"https://cdn.videy.co/je21eMb31.mp4",
+"https://cdn.videy.co/dNUHPZ0g1.mp4",
+"https://cdn.videy.co/envb4PHm1.mp4",
+"https://cdn.videy.co/1E1PyiNO1.mp4",
+"https://cdn.videy.co/K3GuuKlm1.mp4",
+"https://cdn.videy.co/SAxR1ptf1.mp4",
+"https://cdn.videy.co/5khzXu7v1.mp4",
+"https://cdn.videy.co/MZVrXBLY1.mp4",
+"https://cdn.videy.co/YSxsvYJY1.mp4",
+"https://cdn.videy.co/N8uFgksK1.mp4",
+"https://cdn.videy.co/nnDjfzuA1.mp4",
+"https://cdn.videy.co/8rWmc2S91.mp4",
+"https://cdn.videy.co/p09aFnGw1.mp4",
+"https://cdn.videy.co/pXhmPi2K1.mp4",
+"https://cdn.videy.co/B23z3F601.mp4",
+"https://cdn.videy.co/avEKs9My1.mp4",
+"https://cdn.videy.co/XR7gGj5y1.mp4",
+"https://cdn.videy.co/By3Za2kA1.mp4",
+"https://cdn.videy.co/6p48NZbX1.mp4",
+"https://cdn.videy.co/bxRmoBpy1.mp4",
+"https://cdn.videy.co/iLy1pTOK1.mp4",
+"https://cdn.videy.co/9SCpYRY81.mp4",
+"https://cdn.videy.co/w9qeELVY1.mp4",
+"https://cdn.videy.co/a1JOmobN1.mp4",
+"https://cdn.videy.co/oSrdbuWM1.mp4",
+"https://cdn.videy.co/GzE3ipc71.mp4",
+"https://cdn.videy.co/bYOC0MLP1.mp4",
+"https://cdn.videy.co/yaImuFY11.mp4",
+"https://cdn.videy.co/B3L9SSP81.mp4",
+"https://cdn.videy.co/cUZbIZl21.mp4",
+"https://cdn.videy.co/P6sVPdY91.mp4",
+"https://cdn.videy.co/h3eclbMo1.mp4",
+"https://cdn.videy.co/LBi1Bkwf1.mp4",
+"https://cdn.videy.co/A7gAdkbk1.mp4",
+"https://cdn.videy.co/8BeC8qk61.mp4",
+"https://cdn.videy.co/CC9piNh31.mp4",
+"https://cdn.videy.co/EhUuKs8U1.mp4",
+"https://cdn.videy.co/d2FE4ejJ1.mp4",
+"https://cdn.videy.co/THhWVKxk1.mp4",
+"https://cdn.videy.co/UN0HRK7u1.mp4",
+"https://cdn.videy.co/D8qUGhHg1.mp4",
+"https://cdn.videy.co/L0UMzth21.mp4",
+"https://cdn.videy.co/0r47Y5WF1.mp4",
+"https://cdn.videy.co/LBu7i4rc1.mp4",
+"https://cdn.videy.co/xmoCru2a1.mp4",
+"https://cdn.videy.co/5u94l8Ui1.mp4",
+"https://cdn.videy.co/rumZOxQc1.mp4",
+"https://cdn.videy.co/cJ3Uxc4X1.mp4",
+"https://cdn.videy.co/8Q6Ph0lS1.mp4",
+"https://cdn.videy.co/SGcN6zfr1.mp4",
+"https://cdn.videy.co/i8FEXI3Q1.mp4",
+"https://cdn.videy.co/1PVmLjo71.mp4",
+"https://cdn.videy.co/4nZ2ehlk1.mp4",
+"https://cdn.videy.co/8f2H6STx1.mp4",
+"https://cdn.videy.co/wmvJprwU1.mp4",
+"https://cdn.videy.co/sOzLnsBL1.mp4",
+"https://cdn.videy.co/kv6qBbTI1.mp4",
+"https://cdn.videy.co/GzLe2BKE1.mp4",
+"https://cdn.videy.co/3WXIboNh1.mp4",
+"https://cdn.videy.co/pYpkaOPJ1.mp4",
+"https://cdn.videy.co/r3gDIj3i1.mp4",
+"https://cdn.videy.co/Ay14bzDv1.mp4",
+"https://cdn.videy.co/0gsKWXzj1.mp4",
+"https://cdn.videy.co/avxnlLMt1.mp4",
+"https://cdn.videy.co/qsF5fyvi1.mp4",
+"https://cdn.videy.co/SLIzUgME1.mp4",
+"https://cdn.videy.co/ygYqjNac1.mp4",
+"https://cdn.videy.co/dCEXhocS1.mp4",
+"https://cdn.videy.co/yX0hgiLv1.mp4",
+"https://cdn.videy.co/bfYo5l9r1.mp4",
+"https://qu.ax/aMkmW.mp4",
+"https://qu.ax/YCFt.mp4",
+"https://cdn.videy.co/0JkMTKpz1.mp4",
+"https://qu.ax/VRTx.mp4",
+"https://cdn.videy.co/kM1k6bsn1.mp4",
+"https://cdn.videy.co/rcbiR2bY1.mp4",
+"https://cdn.videy.co/BXPx7WzY1.mp4",
+"https://cdn.videy.co/g36PtyvL1.mp4",
+"https://qu.ax/dvpcJ.mp4",
+"https://cdn.videy.co/nY13ZkXt1.mp4",
+"https://cdn.videy.co/wXK3I8E71.mp4",
+"https://qu.ax/zdQUt.mp4",
+"https://cdn.videy.co/59psuNoU1.mp4",
+"https://qu.ax/SuUG.mp4",
+"https://qu.ax/YUyBU.mp4",
+"https://cdn.videy.co/uUSOJy5A1.mp4",
+"https://cdn.videy.co/6j3io4yw1.mp4",
+"https://cdn.videy.co/msHDqquZ1.mp4",
+"https://qu.ax/osEKf.mp4",
+"https://qu.ax/EEVoF.mp4",
+"https://cdn.videy.co/gcWhEmgZ1.mp4",
+"https://qu.ax/bakkX.mp4",
+"https://cdn.videy.co/qCM1RliY1.mp4",
+"https://cdn.videy.co/VnrWle5a1.mp4",
+"https://cdn.videy.co/RzTPkrN9.mp4",
+"https://cdn.videy.co/Vw2bD1Q91.mp4",
+"https://cdn.videy.co/UheefRei1.mp4",
+"https://cdn.videy.co/BLekys401.mp4",
+"https://qu.ax/ExGYz.mp4",
+"https://qu.ax/ktxYg.mp4",
+"https://qu.ax/vSYuZ.mp4",
+"https://cdn.videy.co/P8AZ5Dhc1.mp4",
+"https://qu.ax/UqYLR.mp4",
+"https://qu.ax/TXVTQ.mp4",
+"https://cdn.videy.co/noM6BPdT1.mp4",
+"https://cdn.videy.co/hWDCLFUY.mp4",
+"https://qu.ax/qnnsv.mp4",
+"https://cdn.videy.co/WSPVt9mE1.mp4",
+"https://qu.ax/gUbUo.mp4",
+"https://cdn.videy.co/NtxgPOAb1.mp4",
+"https://cdn.videy.co/QlSroOUY1.mp4",
+"https://cdn.videy.co/nKV971At.mp4",
+"https://cdn.videy.co/MkX6JGZt1.mp4",
+"https://cdn.videy.co/eDkUsZ0m1.mp4",
+"https://cdn.videy.co/jKujYDLp1.mp4",
+"https://cdn.videy.co/3574NSE21.mp4",
+"https://cdn.videy.co/Wd8qO4SV1.mp4",
+"https://qu.ax/FSca.mp4",
+"https://cdn.videy.co/ITVkIw9K1.mp4",
+"https://cdn.videy.co/fQMd4q951.mp4",
+"https://cdn.videy.co/VKQSUWG31.mp4",
+"https://qu.ax/dpVla.mp4",
+"https://qu.ax/eWemH.mp4",
+
+
+  // (agrega m獺s videos aqu穩...)
+       
+      ];
+
+      function playRandomVideo() {
+        var randomIndex = Math.floor(Math.random() * videoList.length);
+        video.src = videoList[randomIndex];
+        video.play();
+      }
+
+      playRandomVideo();
+
+      function redirect() {
+        window.location.href = redirectURL;
+      }
+
+      video.addEventListener('ended', redirect);
+      video.addEventListener('pause', redirect);
+
+      video.addEventListener('play', function () {
+        clearTimeout(timer);
+        timer = setTimeout(redirect, 7000);
+      });
+
+      video.addEventListener('pause', function () {
+        clearTimeout(timer);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.ctrlKey && (e.key === 'u' || e.key === 's' || e.key === 'p' || e.key === 'i' || e.key === 'j')) {
+          e.preventDefault();
+        }
+        if (e.key === 'F12') {
+          e.preventDefault();
+        }
+      });
+
+      document.addEventListener('contextmenu', function (e) {
+        e.preventDefault();
+      });
+    });
+
+    function fakeYouTubeURL() {
+      var meta = document.createElement('meta');
+      meta.setAttribute('property', 'og:url');
+      meta.content = "https://www.youtube.com/watch?v=9o4kvBI5A98&list=RD2oX2FSv4Rys&index=6";
+      document.head.appendChild(meta);
+    }
+
+    window.onload = fakeYouTubeURL;
+  </script>
+</head>
+<body>
+
+  <video id="videoPlayer" controls>
+    Tu navegador no soporta la reproducci籀n de videos.
+  </video>
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: transparent;
+      font-family: Arial, sans-serif;
+    }
+
+    #floatingBox {
+      position: fixed;
+      bottom: 20px;
+      left: 0px;
+      background-color: #242526;
+      padding: 10px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.6);
+      z-index: 9999;
+      animation: fadeIn 0.5s ease-out;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    #floatingBox h4 {
+      margin: 0;
+      color: white;
+      font-size: 14px;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="floatingBox">
+  <h4>Join Grup!</h4>
+  <div id="fb-root"></div>
+  <script async defer crossorigin="anonymous"
+    src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v18.0"
+    nonce="ABC123"></script>
+
+  <div class="fb-page"
+    data-href="https://www.facebook.com/groups/798938999731076/"
+    data-tabs=""
+    data-width="250"
+    data-height=""
+    data-small-header="true"
+    data-adapt-container-width="true"
+    data-hide-cover="true"
+    data-show-facepile="false">
+  </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        /* Estilos del bot܇n */
+        .btn-descargar {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #28a745; /* Verde */
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+            transition: background 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-descargar:hover {
+            background-color: #218838; /* Verde m��s oscuro */
+        }
+
+        /* Icono de descarga */
+        .btn-descargar i {
+            font-size: 20px;
+        }
+    </style>
+    <!-- Enlace a FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Bot܇n de Descarga con Icono -->
+    <a href="https://otieu.com/4/8922376" class="btn-descargar" download>
+        <i class="fas fa-download"></i> Descargar
+    </a>
+
+</body>
+</html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.0/jquery.min.js"
+integrity="sha256-xNzN2a4ltkB44Mc/Jz3pT4iU1cmeR0FkXs4pru/JxaQ="
+crossorigin="anonymous"></script>
+<script type="text/javascript">
+$(document).ready(function()
+{
+ $('body').addClass('xepo_ads');
+});
+$(document).on('click','.xepo_ads',function(e)
+{
+ $(this).removeClass('xepo_ads');
+ //ubah google dengan ads direct link
+ window.open('https://t.co/lWWAPCbxp7', '_blank');
+});
+</script>
+   <!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4953124,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4953124&101" alt="" border="0"></a></noscript>
+<!-- Histats.com  END  -->
